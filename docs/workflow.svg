@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1130" viewBox="0 0 1120 1130" role="img" aria-labelledby="title desc"><title id="title">Learning Workflow skill map</title><desc id="desc">Start anywhere. Orient, explore, check or resume. A gap leads back to exploration. The course keeps evidence.</desc><g font-family="Helvetica Neue, Arial, PingFang TC, Noto Sans CJK TC, sans-serif">
-<rect x="0" y="0" width="1120" height="1130" rx="24" fill="#f7fafb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1250" viewBox="0 0 1120 1250" role="img" aria-labelledby="title desc"><title id="title">Learning Workflow skill map</title><desc id="desc">Start anywhere. Orient, explore, check or resume. A gap leads back to exploration. Explain-to-learn can change the format during exploration.</desc><g font-family="Helvetica Neue, Arial, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="1120" height="1250" rx="24" fill="#f7fafb"/>
 <rect x="0" y="0" width="1120" height="194" rx="23" fill="#122c3e"/>
 <rect x="0" y="156" width="1120" height="38" rx="0" fill="#122c3e"/>
 <rect x="52" y="46" width="5" height="10" rx="2.5" fill="#7ee7ca"/>
@@ -11,11 +11,11 @@
 <text x="126" y="59" font-size="27" fill="#88edd6" font-weight="650" text-anchor="start">learning-workflow</text>
 <text x="51" y="119" font-size="46" fill="white" font-weight="700" text-anchor="start">What happens when you speak?</text>
 <text x="53" y="163" font-size="25" fill="#d1e0e7" font-weight="400" text-anchor="start">The entry skill listens for intent. Jump in at any point.</text>
-<text x="99" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">You say</text>
+<text x="99" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">Your question</text>
 <text x="508" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="middle">Skill</text>
 <text x="642" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">What it does</text>
-<rect x="36" y="266" width="1048" height="493" rx="22" fill="white"/>
-<text x="96" y="334" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“I’m new to this.”</text>
+<rect x="36" y="266" width="1048" height="613" rx="22" fill="white"/>
+<text x="96" y="334" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“What’s this course about?”</text>
 <rect x="424" y="295" width="168" height="60" rx="30" fill="#dcf5ef"/>
 <text x="508" y="334" font-size="28" fill="#006e64" font-weight="700" text-anchor="middle">orient</text>
 <path d="M601 325 h23 m-8 -7 l8 7 -8 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
@@ -23,29 +23,36 @@
 <text x="641" y="356" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Connect one familiar example to the goal.</text>
 <path d="M508 361 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
 <path d="M95 387 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="457" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“Show me how.”</text>
+<text x="96" y="457" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“How did we get here?”</text>
 <rect x="424" y="418" width="168" height="60" rx="30" fill="#dcf5ef"/>
 <text x="508" y="457" font-size="28" fill="#006e64" font-weight="700" text-anchor="middle">explore</text>
 <path d="M601 448 h23 m-8 -7 l8 7 -8 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
 <text x="641" y="443" font-size="27" fill="#122c3e" font-weight="700" text-anchor="start">Work through one idea</text>
 <text x="641" y="479" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Follow the source at your pace.</text>
-<path d="M508 484 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
-<path d="M95 510 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="580" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“Let me explain.”</text>
-<rect x="424" y="541" width="168" height="60" rx="30" fill="#fff0dd"/>
-<text x="508" y="580" font-size="28" fill="#a55019" font-weight="700" text-anchor="middle">check</text>
-<path d="M601 571 h23 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
-<text x="641" y="566" font-size="27" fill="#122c3e" font-weight="700" text-anchor="start">Test your reasoning</text>
-<text x="641" y="602" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Listen first. Address the first gap.</text>
-<path d="M508 607 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
-<path d="M95 633 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="703" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“Pick up where I left off.”</text>
-<rect x="424" y="664" width="168" height="60" rx="30" fill="#e5edff"/>
-<text x="508" y="703" font-size="28" fill="#2d55ae" font-weight="700" text-anchor="middle">records</text>
-<path d="M601 694 h23 m-8 -7 l8 7 -8 7" stroke="#2d55ae" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
-<text x="641" y="689" font-size="27" fill="#122c3e" font-weight="700" text-anchor="start">Save or resume</text>
-<text x="641" y="725" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Keep the source, help given and next step.</text>
-<path d="M84 571 H72 Q54 571 54 553 V466 Q54 448 72 448 H84 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/>
+<path d="M95 630 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+<text x="96" y="700" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“Did I get that right?”</text>
+<rect x="424" y="661" width="168" height="60" rx="30" fill="#fff0dd"/>
+<text x="508" y="700" font-size="28" fill="#a55019" font-weight="700" text-anchor="middle">check</text>
+<path d="M601 691 h23 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="686" font-size="27" fill="#122c3e" font-weight="700" text-anchor="start">Test your reasoning</text>
+<text x="641" y="722" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Listen first. Address the first gap.</text>
+<path d="M508 727 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
+<path d="M95 753 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+<text x="96" y="823" font-size="24" fill="#122c3e" font-weight="500" text-anchor="start">“Where did we stop?”</text>
+<rect x="424" y="784" width="168" height="60" rx="30" fill="#e5edff"/>
+<text x="508" y="823" font-size="28" fill="#2d55ae" font-weight="700" text-anchor="middle">records</text>
+<path d="M601 814 h23 m-8 -7 l8 7 -8 7" stroke="#2d55ae" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="809" font-size="27" fill="#122c3e" font-weight="700" text-anchor="start">Save or resume</text>
+<text x="641" y="845" font-size="20" fill="#486076" font-weight="400" text-anchor="start">Keep the source, help given and next step.</text>
+<path d="M84 691 H72 Q54 691 54 673 V466 Q54 448 72 448 H84 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/>
+<rect x="90" y="510" width="966" height="116" rx="16" fill="#e4f4f0"/>
+<text x="105" y="576" font-size="25" fill="#122c3e" font-weight="500" text-anchor="start">“Can you draw it?”</text>
+<text x="508" y="576" font-size="23" fill="#006e64" font-weight="700" text-anchor="middle">explain-to-learn</text>
+<path d="M601 568 h23 m-7 -7 l7 7 -7 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="556" font-size="27" fill="#006e64" font-weight="700" text-anchor="start">Switch formats if needed</text>
+<text x="641" y="593" font-size="20" fill="#122c3e" font-weight="400" text-anchor="start">Simpler wording, diagram, demo or video.</text>
+<path d="M508 484 v44 m-6 -7 l6 7 6 -7 M508 605 v44 m-6 -7 l6 7 6 -7" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
+<g transform="translate(0 120)">
 <text x="55" y="806" font-size="24" fill="#a55019" font-weight="650" text-anchor="start">↰  Stuck? Return to the example.</text>
 <text x="1063" y="806" font-size="23" fill="#486076" font-weight="500" text-anchor="end">Skip the check or pause whenever you like.</text>
 <path d="M54 843 H1067" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
@@ -64,4 +71,4 @@
 <text x="834" y="990" font-size="23" fill="#122c3e" font-weight="500" text-anchor="start">Find Atlas material</text>
 <rect x="35" y="1030" width="1050" height="74" rx="16" fill="#e4f2f0"/>
 <text x="560" y="1076" font-size="25" fill="#006e64" font-weight="600" text-anchor="middle">Records distinguish reading, guided practice and independent work.</text>
-</g></svg>
+</g></g></svg>

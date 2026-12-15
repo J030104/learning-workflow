@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1130" viewBox="0 0 1120 1130" role="img" aria-labelledby="title desc"><title id="title">學習流程與技能觸發時機</title><desc id="desc">可直接提問、探索、檢查或續讀。遇到卡點回到探索，課程紀錄保存學習證據。</desc><g font-family="Helvetica Neue, Arial, PingFang TC, Noto Sans CJK TC, sans-serif">
-<rect x="0" y="0" width="1120" height="1130" rx="24" fill="#f7fafb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1250" viewBox="0 0 1120 1250" role="img" aria-labelledby="title desc"><title id="title">學習流程與技能觸發時機</title><desc id="desc">可直接提問、探索、檢查或續讀。遇到卡點回到探索，探索時可用 explain-to-learn 換個方式理解。</desc><g font-family="Helvetica Neue, Arial, PingFang TC, Noto Sans CJK TC, sans-serif">
+<rect x="0" y="0" width="1120" height="1250" rx="24" fill="#f7fafb"/>
 <rect x="0" y="0" width="1120" height="194" rx="23" fill="#122c3e"/>
 <rect x="0" y="156" width="1120" height="38" rx="0" fill="#122c3e"/>
 <rect x="52" y="46" width="5" height="10" rx="2.5" fill="#7ee7ca"/>
@@ -11,41 +11,48 @@
 <text x="126" y="59" font-size="27" fill="#88edd6" font-weight="650" text-anchor="start">learning-workflow</text>
 <text x="51" y="119" font-size="46" fill="white" font-weight="700" text-anchor="start">你開口後，哪些技能會接手？</text>
 <text x="53" y="163" font-size="25" fill="#d1e0e7" font-weight="400" text-anchor="start">入口會依照你當下的需求選擇技能。想跳章、插問或自己講，隨時都可以。</text>
-<text x="99" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">你說</text>
+<text x="99" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">你可能會問</text>
 <text x="508" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="middle">觸發技能</text>
 <text x="642" y="245" font-size="23" fill="#486076" font-weight="600" text-anchor="start">會做什麼</text>
-<rect x="36" y="266" width="1048" height="493" rx="22" fill="white"/>
-<text x="96" y="334" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「我完全沒學過。」</text>
+<rect x="36" y="266" width="1048" height="613" rx="22" fill="white"/>
+<text x="96" y="334" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「這門課在學什麼啊？」</text>
 <rect x="424" y="295" width="168" height="60" rx="30" fill="#dcf5ef"/>
 <text x="508" y="334" font-size="28" fill="#006e64" font-weight="700" text-anchor="middle">orient</text>
 <path d="M601 325 h23 m-8 -7 l8 7 -8 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
-<text x="641" y="320" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">建立全局觀</text>
+<text x="641" y="320" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">先抓大方向</text>
 <text x="641" y="356" font-size="20" fill="#486076" font-weight="400" text-anchor="start">用一個生活例子，說清楚今天要解決的問題。</text>
 <path d="M508 361 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
 <path d="M95 387 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="457" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「這一步怎麼來的？」</text>
+<text x="96" y="457" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「這一步是怎麼算的？」</text>
 <rect x="424" y="418" width="168" height="60" rx="30" fill="#dcf5ef"/>
 <text x="508" y="457" font-size="28" fill="#006e64" font-weight="700" text-anchor="middle">explore</text>
 <path d="M601 448 h23 m-8 -7 l8 7 -8 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
 <text x="641" y="443" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">拆解眼前的問題</text>
 <text x="641" y="479" font-size="20" fill="#486076" font-weight="400" text-anchor="start">對準原頁或例子，依你的節奏逐步講解。</text>
-<path d="M508 484 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
-<path d="M95 510 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="580" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「換我講，你聽聽看。」</text>
-<rect x="424" y="541" width="168" height="60" rx="30" fill="#fff0dd"/>
-<text x="508" y="580" font-size="28" fill="#a55019" font-weight="700" text-anchor="middle">check</text>
-<path d="M601 571 h23 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
-<text x="641" y="566" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">用自己的話說一次</text>
-<text x="641" y="602" font-size="20" fill="#486076" font-weight="400" text-anchor="start">先聽你講完，再針對第一個卡點回饋。</text>
-<path d="M508 607 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
-<path d="M95 633 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
-<text x="96" y="703" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「從上次停的地方繼續。」</text>
-<rect x="424" y="664" width="168" height="60" rx="30" fill="#e5edff"/>
-<text x="508" y="703" font-size="28" fill="#2d55ae" font-weight="700" text-anchor="middle">records</text>
-<path d="M601 694 h23 m-8 -7 l8 7 -8 7" stroke="#2d55ae" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
-<text x="641" y="689" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">記下停點，隨時接續</text>
-<text x="641" y="725" font-size="20" fill="#486076" font-weight="400" text-anchor="start">記下來源、用過的提示和下次要接的那一步。</text>
-<path d="M84 571 H72 Q54 571 54 553 V466 Q54 448 72 448 H84 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/>
+<path d="M95 630 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+<text x="96" y="700" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「我這樣理解對嗎？」</text>
+<rect x="424" y="661" width="168" height="60" rx="30" fill="#fff0dd"/>
+<text x="508" y="700" font-size="28" fill="#a55019" font-weight="700" text-anchor="middle">check</text>
+<path d="M601 691 h23 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="686" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">確認理解</text>
+<text x="641" y="722" font-size="20" fill="#486076" font-weight="400" text-anchor="start">聽你說完，指出哪裡想對了、哪裡還要釐清。</text>
+<path d="M508 727 v47 m-7 -8 l7 8 7 -8" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
+<path d="M95 753 H1053" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
+<text x="96" y="823" font-size="26" fill="#122c3e" font-weight="500" text-anchor="start">「上次講到哪了？」</text>
+<rect x="424" y="784" width="168" height="60" rx="30" fill="#e5edff"/>
+<text x="508" y="823" font-size="28" fill="#2d55ae" font-weight="700" text-anchor="middle">records</text>
+<path d="M601 814 h23 m-8 -7 l8 7 -8 7" stroke="#2d55ae" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="809" font-size="29" fill="#122c3e" font-weight="700" text-anchor="start">記下停點，隨時接續</text>
+<text x="641" y="845" font-size="20" fill="#486076" font-weight="400" text-anchor="start">記下來源、用過的提示和下次要接的那一步。</text>
+<path d="M84 691 H72 Q54 691 54 673 V466 Q54 448 72 448 H84 m-8 -7 l8 7 -8 7" stroke="#a55019" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" fill="none"/>
+<rect x="90" y="510" width="966" height="116" rx="16" fill="#e4f4f0"/>
+<text x="105" y="576" font-size="25" fill="#122c3e" font-weight="500" text-anchor="start">「可以畫給我看嗎？」</text>
+<text x="508" y="576" font-size="23" fill="#006e64" font-weight="700" text-anchor="middle">explain-to-learn</text>
+<path d="M601 568 h23 m-7 -7 l7 7 -7 7" stroke="#006e64" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6" fill="none"/>
+<text x="641" y="556" font-size="27" fill="#006e64" font-weight="700" text-anchor="start">需要時，換個方式講解</text>
+<text x="641" y="593" font-size="20" fill="#122c3e" font-weight="400" text-anchor="start">白話解釋、圖解、互動示範或旁白影片。</text>
+<path d="M508 484 v44 m-6 -7 l6 7 6 -7 M508 605 v44 m-6 -7 l6 7 6 -7" stroke="#718d98" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8" fill="none"/>
+<g transform="translate(0 120)">
 <text x="55" y="806" font-size="24" fill="#a55019" font-weight="650" text-anchor="start">↰  卡住就回到例子，換個方式再試。</text>
 <text x="1063" y="806" font-size="23" fill="#486076" font-weight="500" text-anchor="end">可以跳過檢查，也可以隨時喊停。</text>
 <path d="M54 843 H1067" stroke="#dce4e7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"/>
@@ -64,4 +71,4 @@
 <text x="834" y="990" font-size="23" fill="#122c3e" font-weight="500" text-anchor="start">定位 Atlas 教材</text>
 <rect x="35" y="1030" width="1050" height="74" rx="16" fill="#e4f2f0"/>
 <text x="560" y="1076" font-size="25" fill="#006e64" font-weight="600" text-anchor="middle">課程紀錄會分開追蹤閱讀範圍、提示後作答與獨立完成的部分。</text>
-</g></svg>
+</g></g></svg>

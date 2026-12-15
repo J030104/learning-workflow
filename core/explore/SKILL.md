@@ -21,4 +21,4 @@ When several people can react, distinguish one person's change with everyone els
 
 **Compare references.** Check the right version, section and column. Separate explicit coverage, derivable results (show the bridge) and items missing in the inspected range. Give copyable wording for hand entry. Checking a sheet leaves its files untouched.
 
-If the learner is lost, change the representation before adding detail. If ready, use [one check](../check/SKILL.md) or move to the next requested part.
+If the learner is lost, change the representation before adding detail. Use [explain-to-learn](../explain-to-learn/SKILL.md) for a simpler explanation, a diagram to trace relationships, an interactive demo to vary inputs, or a requested narrated video. Reuse the source, terms and values already established. Follow the requested format without asking the learner to choose from a menu. In listening mode describe the key change aloud. If ready, use [one check](../check/SKILL.md) or move to the next requested part.

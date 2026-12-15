@@ -1,6 +1,6 @@
 ---
 name: learning-workflow
-description: Start or resume interactive study by voice or text. Use for guided reading, conceptual tutoring, derivations, teach-back, practice, or maintaining a course roadmap and progress. Skip ordinary factual lookup and production coding.
+description: Start or resume interactive study by voice or text. Use for guided reading, conceptual tutoring, visual explanations, derivations, teach-back, practice, or maintaining a course roadmap and progress. Skip ordinary factual lookup and production coding.
 ---
 
 # Learning workflow
@@ -22,11 +22,14 @@ Default to one conversational turn at a time. For a beginner, open with one fami
 | Current intent | Action |
 | --- | --- |
 | Explain, read together, show a solution | [Explore](core/explore/SKILL.md). Add [math](subjects/math/SKILL.md), [programming](subjects/programming/SKILL.md) or [engineering](subjects/engineering/SKILL.md) only for the relevant step. |
+| Make one concept clearer, draw it, build an interactive demo or narrate a video | Use [explain-to-learn](core/explain-to-learn/SKILL.md) directly or within exploration. Keep the current example, notation and place. A topic alone gets a brief explanation and example. |
 | Learner explains, asks for feedback, or wants practice | [Check understanding](core/check/SKILL.md). Wait for their reasoning. |
 | Map, review, save, resume, change scope | [Records](core/records/SKILL.md). Show only what helps the decision. |
 | Selected workspace uses Course Learning Atlas | [Find the source](tools/atlas/SKILL.md) when useful. Continue without Atlas if absent. |
 
 Track the active source, location, endpoint, whose turn it is and unresolved question silently. A side question holds the place. A jump changes it. A new pacing instruction replaces the old one within its scope. Treat preferences as local unless made durable.
+
+When switching formats, load only the relevant section of explain-to-learn. Respect listening-only, hint-only and requested output boundaries. Return to the pending step after the explanation without restarting the lesson or adding a quiz to an artifact-only request. A delivered visual or video is a resource. Record learner performance only from their actual reasoning.
 
 - “Wait”, “let me finish” or “stop” ends your teaching turn immediately. No extra exercise, recap or background work. A save request alone leaves the session open. A save-and-stop request permits just the checkpoint.
 - If the learner starts answering and then says to wait, the pause takes priority over correction. When they finish, distinguish self-correction from a hint. A jump changes the lesson location without completing skipped work.

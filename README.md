@@ -8,7 +8,7 @@ Start with a topic, a page, or “continue where we stopped.” Get the big pict
 
 <a href="docs/workflow-zh.png">繁體中文流程圖</a> · <a href="docs/workflow.svg">English SVG</a> · <a href="docs/workflow-zh.svg">中文 SVG</a>
 
-<img src="docs/workflow.png" width="100%" alt="Learning Workflow routes by intent. Orient introduces a topic, explore follows an example, check listens for reasoning and loops back when needed. Records saves or resumes. Math, programming, engineering and Atlas join on demand.">
+<img src="docs/workflow.png" width="100%" alt="Orient introduces a topic. Explore works through an example. Explain-to-learn can switch to a simpler explanation, diagram, demo or narrated video. Check listens for reasoning. Records saves or resumes. Math, programming, engineering and Atlas join on demand.">
 
 You can enter at any step. A pause stops the lesson. Ask for a hint, take over the explanation or skip a check. The assistant updates the course record at meaningful points.
 
@@ -33,6 +33,7 @@ At this point the record can credit your explanation. The new prediction stays o
 | “Give me the map in a minute.” | See the relationships, your current spot and one suggested next step. |
 | “先看這張圖，等我說下一頁。” | Follow the labels and arrows. Side questions keep your place. |
 | “Show every line through page 14.” | Follow the original notation through the endpoint without repeated check-ins. |
+| “還是有點抽象，可以畫給我看嗎？” | Use the same example in a diagram, then pick up at the step that was unclear. |
 | “我先講，卡住再提示。” | Take the floor. Get a hint when you need one. |
 | “Show my gaps. Move this branch first.” | Inspect and reorder your plan while keeping the evidence intact. |
 
@@ -48,6 +49,7 @@ Without a course, start immediately in chat. With read-only access, keep a copya
 | --- | --- |
 | One entry point | [Learning Workflow](SKILL.md) chooses what to load for the current turn. |
 | Core | [Orientation](core/orient/SKILL.md) · [Exploration](core/explore/SKILL.md) · [Understanding checks](core/check/SKILL.md) · [Roadmap and progress](core/records/SKILL.md) |
+| Change how an idea is explained | [Explain to Learn](core/explain-to-learn/SKILL.md) uses plain language, a diagram, an interactive demo or a narrated video. You can request it directly or during a lesson. |
 | Optional methods | [Math](subjects/math/SKILL.md) · [Programming](subjects/programming/SKILL.md) · [Engineering](subjects/engineering/SKILL.md) |
 | Optional integration | [Course Learning Atlas](tools/atlas/SKILL.md) locates source material. No site build required. |
 
