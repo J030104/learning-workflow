@@ -6,26 +6,15 @@ Start with a topic, a page, or “continue where we stopped.” Get the big pict
 
 ## How a session works
 
-```mermaid
-flowchart TD
-    A["Choose a topic or resume"] --> B["See the big picture"]
-    B --> C["Explore one idea or example"]
-    C --> D["Explain it in your words"]
-    D --> E{"What needs work?"}
-    E -->|One missing link| C
-    E -->|Ready| F["Try a new case or move on"]
-    C -. Skip the check .-> F
-    F --> G["Save the next starting point"]
-    G -. Next session .-> A
-    H["Course materials and history"] -. Guide .-> B
-    G -. Update .-> I["Course roadmap and progress"]
-```
+<a href="docs/workflow-zh.png">繁體中文流程圖</a> · <a href="docs/workflow.svg">English SVG</a> · <a href="docs/workflow-zh.svg">中文 SVG</a>
 
-You choose the pace. Interrupt, take over, ask for the full solution or stop at any time. The assistant handles course records quietly as you go.
+<img src="docs/workflow.png" width="100%" alt="Learning Workflow routes by intent. Orient introduces a topic, explore follows an example, check listens for reasoning and loops back when needed. Records saves or resumes. Math, programming, engineering and Atlas join on demand.">
+
+You can enter at any step. A pause stops the lesson. Ask for a hint, take over the explanation or skip a check. The assistant updates the course record at meaningful points.
 
 ## Try it
 
-Open your course folder after [setup](docs/setup.md). A single sentence is enough.
+After [setup](docs/setup.md), start with a topic or paste a course link. Open a private course folder if you want progress saved across chats.
 
 **Codex** · `$learning-workflow Why do larger groups count more in an average?`
 
@@ -63,3 +52,5 @@ Without a course, start immediately in chat. With read-only access, keep a copya
 | Optional integration | [Course Learning Atlas](tools/atlas/SKILL.md) locates source material. No site build required. |
 
 To extend it, add a focused skill folder under `subjects/` or `tools/` and link it from the entry skill with a clear trigger. Keep course data and machine-specific paths outside this repository.
+
+[What the three beginner simulations covered](docs/field-checks.md)
