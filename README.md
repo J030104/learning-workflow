@@ -1,14 +1,16 @@
 # Learning Workflow
 
-Start with a topic, a page, or “continue where we stopped.” Get the big picture, work through the part that matters, and try explaining it back. Your course keeps the roadmap and the evidence for next time.
+**English** · [Traditional Chinese](README.zh-TW.md)
+
+Study by voice or text in Codex or Claude Code. Start with a topic, a page or a course link. Get the big picture, work through one example and explain it in your own words. Next time, pick up at the step where you got stuck.
 
 [Set up Codex or Claude Code](docs/setup.md) · [See a sample roadmap](core/records/example.md) · [Read the entry skill](SKILL.md)
 
 ## How a session works
 
-<a href="docs/workflow-zh.png">繁體中文流程圖</a> · <a href="docs/workflow.svg">English SVG</a> · <a href="docs/workflow-zh.svg">中文 SVG</a>
-
 <img src="docs/workflow.png" width="100%" alt="Orient introduces a topic. Explore works through an example. Explain-to-learn can switch to a simpler explanation, diagram, demo or narrated video. Check listens for reasoning. Records saves or resumes. Math, programming, engineering and Atlas join on demand.">
+
+[Open the full-size diagram](docs/workflow.svg)
 
 You can enter at any step. A pause stops the lesson. Ask for a hint, take over the explanation or skip a check. The assistant updates the course record at meaningful points.
 
@@ -16,9 +18,9 @@ You can enter at any step. A pause stops the lesson. Ask for a hint, take over t
 
 After [setup](docs/setup.md), start with a topic or paste a course link. Open a private course folder if you want progress saved across chats.
 
-**Codex** · `$learning-workflow Why do larger groups count more in an average?`
+**Codex** · `$learning-workflow Why can’t I just average two group averages?`
 
-**Claude Code** · `/learning-workflow Why do larger groups count more in an average?`
+**Claude Code** · `/learning-workflow Why can’t I just average two group averages?`
 
 > **Tutor** — Each person gets one vote. Imagine two people averaging 4 and three averaging 9. The two groups contribute 8 and 27 points. That's 35 points across five people, so the mean is 7.
 >
@@ -30,12 +32,12 @@ At this point the record can credit your explanation. The new prediction stays o
 
 | Say this | What happens |
 | --- | --- |
-| “Give me the map in a minute.” | See the relationships, your current spot and one suggested next step. |
-| “先看這張圖，等我說下一頁。” | Follow the labels and arrows. Side questions keep your place. |
-| “Show every line through page 14.” | Follow the original notation through the endpoint without repeated check-ins. |
-| “還是有點抽象，可以畫給我看嗎？” | Use the same example in a diagram, then pick up at the step that was unclear. |
-| “我先講，卡住再提示。” | Take the floor. Get a hint when you need one. |
-| “Show my gaps. Move this branch first.” | Inspect and reorder your plan while keeping the evidence intact. |
+| “Can you give me a one-minute overview?” | See the relationships, your current spot and one suggested next step. |
+| “Walk me through this figure. Wait for me to turn the page.” | Follow the labels and arrows. Side questions keep your place. |
+| “Go line by line until the end of page 14.” | Follow the original notation through the endpoint without repeated check-ins. |
+| “I’m still lost. Can you draw it?” | Use the same example in a diagram, then pick up at the step that was unclear. |
+| “Let me try first. Give me a hint if I get stuck.” | Take the floor. Get a hint when you need one. |
+| “What haven’t I covered yet? Let’s start there.” | Inspect and reorder your plan while keeping the evidence intact. |
 
 ## What stays with the course
 
